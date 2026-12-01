@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-02",
+  "scope": "SEO tecnica, anteprime, collegamenti contestuali e pagine di servizio",
+  "base_commit": "28d3e4cafcc48ba4c740394186390424e93ab869",
+  "articles_preserved": 106,
+  "service_pages": [
+    "consulenza-ai-aziende.html",
+    "consulenza-tiktok-shop.html",
+    "formazione-digitale-aziende.html"
+  ],
+  "new_contextual_inbound_links": 9,
+  "preview_strategy": "Picture/img responsive WebP per Unsplash; lazy per griglia e home; singola evidenza eager/high. Immagini locali esistenti conservate con dimensioni reali e lazy.",
+  "measured_remote_default_preview_bytes": 3397828,
+  "text_review": [
+    {
+      "page": "consulenza-ai-aziende",
+      "before": {
+        "length": 2637,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/consulenza-ai-aziende.txt",
+          "word_count": 389,
+          "sentence_count": 27,
+          "burstiness_cv": 0.3946,
+          "lexical_diversity": 0.8686,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.235,
+          "confidence_level": "CLEAN",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [],
+          "findings_confidence": [],
+          "notes": []
+        }
+      },
+      "after": {
+        "length": 2637,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/consulenza-ai-aziende-clean.txt",
+          "word_count": 389,
+          "sentence_count": 27,
+          "burstiness_cv": 0.3946,
+          "lexical_diversity": 0.8686,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.235,
+          "confidence_level": "CLEAN",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [],
+          "findings_confidence": [],
+          "notes": []
+        }
+      },
+      "unchanged": true
+    },
+    {
+      "page": "consulenza-tiktok-shop",
+      "before": {
+        "length": 2739,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/consulenza-tiktok-shop.txt",
+          "word_count": 411,
+          "sentence_count": 25,
+          "burstiness_cv": 0.3346,
+          "lexical_diversity": 0.8431,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.37,
+          "confidence_level": "LOW",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [
+            "Unnaturally uniform sentence cadence (CV=0.33 < 0.35)"
+          ],
+          "findings_confidence": [
+            "informational"
+          ],
+          "notes": []
+        }
+      },
+      "after": {
+        "length": 2739,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/consulenza-tiktok-shop-clean.txt",
+          "word_count": 411,
+          "sentence_count": 25,
+          "burstiness_cv": 0.3346,
+          "lexical_diversity": 0.8431,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.37,
+          "confidence_level": "LOW",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [
+            "Unnaturally uniform sentence cadence (CV=0.33 < 0.35)"
+          ],
+          "findings_confidence": [
+            "informational"
+          ],
+          "notes": []
+        }
+      },
+      "unchanged": true
+    },
+    {
+      "page": "formazione-digitale-aziende",
+      "before": {
+        "length": 2886,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/formazione-digitale-aziende.txt",
+          "word_count": 416,
+          "sentence_count": 30,
+          "burstiness_cv": 0.3637,
+          "lexical_diversity": 0.8715,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.235,
+          "confidence_level": "CLEAN",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [],
+          "findings_confidence": [],
+          "notes": []
+        }
+      },
+      "after": {
+        "length": 2886,
+        "suspicious_total": 0,
+        "hits": [],
+        "notes": [
+          "Layer A only: invisible/format Unicode and space homoglyphs (edit-based carriers).",
+          "Statistical (token-sampling) watermarks are not detectable here; use Layer B rewrite.",
+          "Inspect kinds: strip, bidi, tag_chars, variation_selector, zwj_family, private_use, space, confusable, other_cf.",
+          "Load-bearing invisibles are preserved by default during cleaning: emoji glue, CJK/Mongolian variation selectors, script joiners, complete flag tag sequences, same-script fillers/selectors (Mongolian FVS, Khmer inherent vowels, Hangul jamo fillers), RTL directional marks/paired embeddings, orthographic Arabic/Syriac Cf marks, and visible-layout format controls next to their own script (Egyptian hieroglyph quadrat, Duployan shorthand, musical beaming). Inspection still reports bidi controls. Use explicit strip flags only after review.",
+          "No deterministic Layer A (invisible Unicode/format) carriers detected; statistical and pixel-domain marks are out of scope here."
+        ],
+        "stylometry": {
+          "path": "/tmp/seo-fix-dec02/formazione-digitale-aziende-clean.txt",
+          "word_count": 416,
+          "sentence_count": 30,
+          "burstiness_cv": 0.3637,
+          "lexical_diversity": 0.8715,
+          "ai_ngram_density": 0.0,
+          "matched_markers": [],
+          "score": 0.235,
+          "confidence_level": "CLEAN",
+          "density_tier": "low",
+          "status": "ok",
+          "findings": [],
+          "findings_confidence": [],
+          "notes": []
+        }
+      },
+      "unchanged": true
+    }
+  ],
+  "limits": [
+    "Nessun dato Search Console disponibile",
+    "PageSpeed API ha restituito HTTP 429 durante l’audit",
+    "Viewport mobile/tablet non controllati da un renderer disponibile; desktop da verificare sul deployment"
+  ],
+  "public_verification": "pending"
+}

@@ -5,7 +5,8 @@
     "desc": "AI literacy in azienda: destinatari, competenze e passaggi per costruire un percorso di alfabetizzazione all’intelligenza artificiale adatto ai ruoli.",
     "category": "Formazione & Learning Design",
     "minutes": 3,
-    "file": "ai-literacy-in-azienda-cosa-devono-fare-concretamente-le-imprese.html"
+    "file": "ai-literacy-in-azienda-cosa-devono-fare-concretamente-le-imprese.html",
+    "image_alt": "Composizione con le lettere AI su uno sfondo giallo"
   },
   "2": {
     "slug": "come-valutare-le-competenze-ai-dei-dipendenti",
@@ -13,7 +14,8 @@
     "desc": "Come valutare le competenze AI dei dipendenti con assessment, prove pratiche e criteri per individuare i bisogni formativi del team.",
     "category": "Formazione & Learning Design",
     "minutes": 3,
-    "file": "come-valutare-le-competenze-ai-dei-dipendenti.html"
+    "file": "come-valutare-le-competenze-ai-dei-dipendenti.html",
+    "image_alt": "Scritta AI con punto interrogativo su una superficie chiara"
   },
   "3": {
     "slug": "come-costruire-un-piano-di-formazione-ai-per-unazienda",
@@ -21,7 +23,8 @@
     "desc": "Come costruire un piano di formazione AI aziendale, dall’analisi dei bisogni agli obiettivi, alle esercitazioni e alla valutazione delle competenze.",
     "category": "Formazione & Learning Design",
     "minutes": 3,
-    "file": "come-costruire-un-piano-di-formazione-ai-per-unazienda.html"
+    "file": "come-costruire-un-piano-di-formazione-ai-per-unazienda.html",
+    "image_alt": "Docente davanti a partecipanti seduti in aula"
   },
   "4": {
     "slug": "digital-twin-e-avatar-ai-per-la-formazione-aziendale",
@@ -29,7 +32,8 @@
     "desc": "Digital twin e avatar AI per la formazione aziendale: applicazioni, limiti e criteri per progettare video e aggiornare i contenuti didattici.",
     "category": "AI Content & Digital Twin",
     "minutes": 3,
-    "file": "digital-twin-e-avatar-ai-per-la-formazione-aziendale.html"
+    "file": "digital-twin-e-avatar-ai-per-la-formazione-aziendale.html",
+    "image_alt": "Dettaglio di due persone con abiti chiari e bordi rosa"
   },
   "5": {
     "slug": "contenuti-generati-con-lai-quando-devono-essere-dichiarati",
@@ -37,7 +41,8 @@
     "desc": "Contenuti generati con l’AI: obblighi di trasparenza, casi da distinguere e verifiche da svolgere prima della pubblicazione.",
     "category": "AI Content & Digital Twin",
     "minutes": 3,
-    "file": "contenuti-generati-con-lai-quando-devono-essere-dichiarati.html"
+    "file": "contenuti-generati-con-lai-quando-devono-essere-dichiarati.html",
+    "image_alt": "Computer portatile con una pagina dedicata all’AI sullo schermo"
   },
   "6": {
     "slug": "creator-economy-in-italia-come-sta-cambiando-il-mercato",
@@ -45,7 +50,8 @@
     "desc": "Creator economy in Italia: modelli di ricavo, rapporti con i brand e competenze per costruire attività sostenibili oltre le sponsorizzazioni.",
     "category": "Influencer & Creator Marketing",
     "minutes": 3,
-    "file": "creator-economy-in-italia-come-sta-cambiando-il-mercato.html"
+    "file": "creator-economy-in-italia-come-sta-cambiando-il-mercato.html",
+    "image_alt": "Donna con cuffie e microfono in uno studio illuminato di viola"
   },
   "7": {
     "slug": "come-guadagnano-i-content-creator",
@@ -53,7 +59,8 @@
     "desc": "Come guadagnano i content creator tra sponsorizzazioni, affiliazioni, prodotti e servizi: modelli di ricavo e criteri per diversificarli.",
     "category": "Influencer & Creator Marketing",
     "minutes": 3,
-    "file": "come-guadagnano-i-content-creator.html"
+    "file": "come-guadagnano-i-content-creator.html",
+    "image_alt": "Uomo con occhiali scuri e giacca nera"
   },
   "8": {
     "slug": "dal-creator-allimprenditore-come-costruire-un-business-sostenibile",
@@ -61,7 +68,8 @@
     "desc": "Dal creator all’imprenditore: come definire un’offerta, diversificare i ricavi e organizzare un’attività sostenibile intorno alla propria community.",
     "category": "Sales & Business Development",
     "minutes": 3,
-    "file": "dal-creator-allimprenditore-come-costruire-un-business-sostenibile.html"
+    "file": "dal-creator-allimprenditore-come-costruire-un-business-sostenibile.html",
+    "image_alt": "Composizione con monete e frecce su sfondo rosa"
   },
   "9": {
     "slug": "creator-marketing-b2b-perche-interessa-sempre-piu-aziende",
@@ -69,7 +77,8 @@
     "desc": "Creator marketing B2B: come scegliere professionisti e contenuti utili, definire gli obiettivi e valutare il contributo alla strategia aziendale.",
     "category": "Influencer & Creator Marketing",
     "minutes": 3,
-    "file": "creator-marketing-b2b-perche-interessa-sempre-piu-aziende.html"
+    "file": "creator-marketing-b2b-perche-interessa-sempre-piu-aziende.html",
+    "image_alt": "Smartphone in una composizione rosa con scritte sulla creator economy"
   },
   "10": {
     "slug": "creator-virtuali-e-influencer-ai-opportunita-e-limiti",
@@ -77,7 +86,8 @@
     "desc": "Creator virtuali e influencer AI: opportunità per i brand, limiti di credibilità e aspetti da valutare prima di avviare un progetto.",
     "category": "AI Content & Digital Twin",
     "minutes": 3,
-    "file": "creator-virtuali-e-influencer-ai-opportunita-e-limiti.html"
+    "file": "creator-virtuali-e-influencer-ai-opportunita-e-limiti.html",
+    "image_alt": "Persone con visori per la realtà virtuale in uno spazio interno"
   },
   "11": {
     "slug": "come-scegliere-un-influencer-per-una-campagna",
