@@ -202,9 +202,100 @@
     }
   ],
   "limits": [
-    "Nessun dato Search Console disponibile",
-    "PageSpeed API ha restituito HTTP 429 durante l’audit",
-    "Viewport mobile/tablet non controllati da un renderer disponibile; desktop da verificare sul deployment"
+    "Nessun dato della proprietà Search Console disponibile",
+    "Viewport mobile/tablet non controllati",
+    "PageSpeed API: anche il nuovo tentativo ha restituito HTTP Error 429: Too Many Requests"
   ],
-  "public_verification": "pending"
+  "public_verification": {
+    "status": "pass",
+    "canonical_urls": 112,
+    "articles": 106,
+    "featured": 1,
+    "lazy_grid": 105,
+    "service_pages": 3,
+    "public_files_verified": 124,
+    "featured_selected_image": {
+      "url": "https://images.unsplash.com/photo-1746440160680-2c50206e568a?fit=max&w=1280&q=72&fm=webp",
+      "content_type": "image/webp",
+      "bytes": 650162,
+      "status": 200
+    },
+    "checked_at": "2026-12-02T08:42:48.503161+00:00"
+  },
+  "deployment": {
+    "commit": "af9c8c8ee48561965cc8816e0c4e5e997cee6dc4",
+    "status": "success",
+    "run_url": "https://github.com/marcododaro90-lang/marco-dodaro-website/actions/runs/46771694952"
+  },
+  "desktop_render": {
+    "status": "pass",
+    "viewport_width": 1363,
+    "pages": [
+      "index.html",
+      "blog.html",
+      "consulenza-ai-aziende.html",
+      "consulenza-tiktok-shop.html",
+      "formazione-digitale-aziende.html"
+    ],
+    "checks": [
+      "Nessun overflow orizzontale osservato",
+      "Singola evidenza e tre colonne nel blog",
+      "Ritaglio panoramico, object-fit cover e foto caricata",
+      "Etichetta Ultimi articoli con colore #666",
+      "105 immagini di griglia lazy",
+      "Ritratto home eager/high",
+      "Breadcrumb e CTA dei servizi visibili"
+    ],
+    "mobile_tablet": "not_verified"
+  },
+  "rich_results_tests": [
+    {
+      "page": "consulenza-ai-aziende.html",
+      "result": "https://search.google.com/test/rich-results/result?id=1CLLXSJY_vAd-YGWlCnGUA",
+      "items": {
+        "Breadcrumbs": 1
+      },
+      "status": "valid"
+    },
+    {
+      "page": "consulenza-tiktok-shop.html",
+      "result": "https://search.google.com/test/rich-results/result?id=bEzlJlOEgFz_nbPnqYBIqg",
+      "items": {
+        "Breadcrumbs": 1
+      },
+      "status": "valid"
+    },
+    {
+      "page": "formazione-digitale-aziende.html",
+      "result": "https://search.google.com/test/rich-results/result?id=l9Fs-SCSwqUinxIFL7qWDA",
+      "items": {
+        "Breadcrumbs": 1
+      },
+      "status": "valid"
+    },
+    {
+      "page": "google-moduli-quiz-feedback-partecipanti.html",
+      "result": "https://search.google.com/test/rich-results/result?id=iFC-FdkAw1Wca03KJb0XdQ",
+      "items": {
+        "Articles": 1,
+        "Breadcrumbs": 1,
+        "Image Metadata": 1
+      },
+      "status": "valid",
+      "non_critical_issues": [
+        "Image Metadata: copyrightNotice optional missing. Non compilato senza verifica del titolare."
+      ]
+    }
+  ],
+  "performance_measurement": {
+    "baseline_blog_cover_source_bytes": 26497706,
+    "new_blog_default_src_bytes": 4039838,
+    "scope": "Somma delle versioni src delle 106 copertine. Non è un tempo di caricamento né un trasferimento browser misurato; srcset varia con viewport e DPR. Nessun Core Web Vital inferito.",
+    "lazy_grid_images": 105
+  },
+  "performance_api_retry": {
+    "date": "2026-12-02",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
 }
